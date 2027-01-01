@@ -151,7 +151,7 @@ and a missing Visual C++ runtime.
 
 ---
 
-*Among Us · Updated 2026-12-31 · Shared under the MIT License*
+*Among Us · Updated 2027-01-01 · Shared under the MIT License*
 
 
-*Last updated: 2026-12-31*
+*Last updated: 2027-01-01*
